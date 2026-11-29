@@ -41,6 +41,7 @@
       </nav>
       <div class="user-menu">
         <span>{{ user.get_full_name|default:user.username }}</span>
+        <a href="{% url 'password_change' %}">Change password</a>
         <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="link-button" type="submit">Sign out</button></form>
       </div>
     {% else %}
