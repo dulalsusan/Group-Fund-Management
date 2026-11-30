@@ -312,6 +312,10 @@ hr { margin: 20px 0; border: 0; border-top: 1px solid var(--line); }
   box-shadow: 0 8px 18px rgb(36 92 70 / 16%);
 }
 .login-submit span:last-child { font-size: 18px; line-height: 1; }
+.reset-wrap { align-items: center; }
+.reset-aside h1 em { display: block; }
+.reset-panel .login-form { gap: 20px; }
+.reset-panel .login-icon svg { width: 21px; height: 21px; }
 .narrow-panel { max-width: 700px; margin: 8vh auto; padding: 36px; }
 .receipt { max-width: 680px; margin: 20px auto; padding: 38px; }
 .receipt-header { display: flex; align-items: center; gap: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
